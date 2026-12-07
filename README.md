@@ -1,4 +1,4 @@
-# Czech it out — www.czio.cz
+# Czech it out — jegorka2021.github.io
 
 Static site for private day trips from Prague, served by GitHub Pages. No build step.
 
