@@ -4,275 +4,37 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Czech it out</title>
+  <title>Czech it out – Private Day Trips from Prague</title>
+  <meta name="description" content="Private guided day trips from Prague to Český Krumlov, Kutná Hora, Karlštejn, Pilsen, Dresden &amp; Bastei Bridge, Moravia and more – door-to-door with a local guide." />
+  <link rel="canonical" href="https://www.czio.cz/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Czech it out" />
+  <meta property="og:title" content="Czech it out – Private Day Trips from Prague" />
+  <meta property="og:description" content="Private guided day trips from Prague to Český Krumlov, Kutná Hora, Karlštejn, Pilsen, Dresden &amp; Bastei Bridge, Moravia and more – door-to-door with a local guide." />
+  <meta property="og:image" content="https://www.czio.cz/static/images/chat.png" />
+  <meta name="theme-color" content="#1e293b" />
 
-  <!-- Favicons -->
-  <!-- Основной favicon -->
-  <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicons/favicon-16x16.png">
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicons/favicon-32x32.png" />
+  <link rel="apple-touch-icon" href="favicons/favicon-180x180.png" />
+  <link rel="manifest" href="favicons/manifest.webmanifest" />
 
-  <!-- Apple и Android иконки -->
-  <link rel="apple-touch-icon" sizes="180x180" href="favicons/favicon-180x180.png">
-  <link rel="icon" type="image/png" sizes="192x192" href="favicons/favicon-192x192.png">
-  <link rel="icon" type="image/png" sizes="512x512" href="favicons/favicon-512x512.png">
-
-  <!-- PWA манифест -->
-  <link rel="manifest" href="favicons/manifest.webmanifest">
-
-  <!-- Цвет адресной строки на Android -->
-  <meta name="theme-color" content="#000000">
-
-  <!-- Styles -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet"
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
     integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT" crossorigin="anonymous" />
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" />
-  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
-  <link rel="stylesheet" href="/static/styles.css" />
-  <link rel="stylesheet" href="/static/theme-toggle.js" />
-  <script src="form.js" defer></script>
-
-  <style>
-    body,
-    html {
-      overflow-x: hidden;
-    }
-
-    :root {
-      --primary-color: #2563eb;
-      --secondary-color: #475569;
-      --accent-color: #f59e0b;
-      --text-color: #1e293b;
-      --background-color: #ffffff;
-      --card-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-      --transition: all 0.3s ease;
-    }
-
-    body {
-      font-family: 'Plus Jakarta Sans', sans-serif;
-      color: var(--text-color);
-      line-height: 1.6;
-    }
-
-    .navbar {
-      padding: 1rem 0;
-      background: rgba(255, 255, 255, 0.9) !important;
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid rgba(0, 0, 0, 0.05);
-    }
-
-    .navbar-brand {
-      font-weight: 700;
-      font-size: 1.5rem;
-      color: var(--text-color) !important;
-    }
-
-    .navbar-brand img {
-      transition: var(--transition);
-      width: 120px;
-      height: auto;
-      border-radius: 30px;
-      box-sizing: border-box;
-    }
-
-    .navbar-brand:hover img {
-      transform: scale(1.05);
-    }
-
-    .navbar-nav .nav-item {
-      margin: 0 5px;
-    }
-
-    .nav-link {
-      font-size: 1.1rem !important;
-      font-weight: 500 !important;
-      color: var(--text-color) !important;
-      padding: 0.7rem 1.2rem !important;
-      border-radius: 12px;
-      transition: all 0.3s ease;
-      position: relative;
-      z-index: 1;
-      overflow: hidden;
-    }
-
-    .nav-link::before {
-      content: '';
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background: var(--primary-color);
-      border-radius: 12px;
-      transform: translateY(100%);
-      transition: transform 0.3s ease;
-      z-index: -1;
-      opacity: 0.1;
-    }
-
-    .nav-link:hover::before,
-    .nav-link.active::before {
-      transform: translateY(0);
-    }
-
-    .nav-link:hover {
-      color: var(--primary-color) !important;
-      transform: translateY(-2px);
-    }
-
-    .nav-link.active {
-      color: var(--primary-color) !important;
-      background: rgba(37, 99, 235, 0.1);
-    }
-
-    .nav-link i {
-      font-size: 1.1rem;
-      transition: transform 0.3s ease;
-    }
-
-    .nav-link:hover i {
-      transform: translateY(-2px);
-    }
-
-    .btn-book-now {
-      background: linear-gradient(135deg, var(--primary-color), #1d4ed8);
-      border: none;
-      padding: 0.7rem 1.5rem !important;
-      font-weight: 600;
-      letter-spacing: 0.5px;
-      box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.2);
-      transition: all 0.3s ease;
-    }
-
-    .btn-book-now:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 6px 8px -1px rgba(37, 99, 235, 0.3);
-      background: linear-gradient(135deg, #1d4ed8, var(--primary-color));
-    }
-
-    @media (max-width: 991px) {
-      .navbar-collapse {
-        background: rgba(255, 255, 255, 0.95);
-        padding: 1rem;
-        border-radius: 1rem;
-        margin-top: 1rem;
-        box-shadow: var(--card-shadow);
-      }
-
-      .navbar-nav {
-        gap: 0.5rem;
-      }
-
-      .nav-link::before {
-        display: none;
-      }
-
-      .nav-link {
-        padding: 0.5rem 1rem !important;
-        border-radius: 8px;
-      }
-
-      .nav-link:hover {
-        background: rgba(37, 99, 235, 0.1);
-        transform: none;
-      }
-    }
-
-    .card {
-      border: none;
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: var(--card-shadow);
-      transition: var(--transition);
-    }
-
-    .card:hover {
-      transform: translateY(-5px);
-      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
-    }
-
-    .btn-primary {
-      background: var(--primary-color);
-      border: none;
-      border-radius: 8px;
-      padding: 0.75rem 1.5rem;
-      font-weight: 600;
-      transition: var(--transition);
-    }
-
-    .btn-primary:hover {
-      background: #1d4ed8;
-      transform: translateY(-2px);
-    }
-
-    .form-select {
-      border-radius: 8px;
-      border: 2px solid #e2e8f0;
-      padding: 0.75rem 1rem;
-    }
-
-    .vidtext h1 {
-      font-size: 3.5rem;
-      font-weight: 700;
-      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
-    }
-
-    .testimonial-section {
-      background: #f8fafc;
-
-    }
-
-    .carousel-inner {
-      height: 500px;
-      flex-direction: column;
-      justify-content: center;
-      overflow: hidden;
-    }
-
-    @media (max-width: 767px) {
-
-      .carousel-control-prev,
-      .carousel-control-next {
-        display: none;
-      }
-
-      .carousel-inner {
-        height: 870px;
-        flex-direction: column;
-        justify-content: center;
-        overflow: hidden;
-      }
-    }
-
-
-
-    .blockquote p {
-      font-size: 1.25rem;
-      font-weight: 500;
-    }
-
-    footer {
-      background: #1e293b !important;
-    }
-
-    .hover-lift {
-      transition: var(--transition);
-    }
-
-    .hover-lift:hover {
-      transform: translateY(-3px);
-      opacity: 0.8;
-    }
-  </style>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="static/styles.css" />
+  <script>document.documentElement.classList.add('js');</script>
 </head>
 
 <body>
-  
-  <!-- Navbar -->
-  <header>
-    <nav class="navbar navbar-expand-lg" id="mainNav">
+  <header class="sticky-top">
+    <nav class="navbar navbar-expand-lg site-nav py-3">
       <div class="container">
-        <a class="navbar-brand d-flex align-items-center" href="index.html">
-          <img src="static/images/chat.png" alt="Czech it out logo" height="40" class="me-3" />
+        <a class="navbar-brand d-flex align-items-center gap-3" href="index.html">
+          <img src="static/images/logo-128.png" alt="" width="64" height="64" />
           <span>Czech it out</span>
         </a>
         <button class="navbar-toggler border-0 p-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
@@ -280,24 +42,18 @@
           <i class="bi bi-list fs-1"></i>
         </button>
         <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
-          <ul class="navbar-nav align-items-center">
+          <ul class="navbar-nav align-items-lg-center">
             <li class="nav-item">
-              <a class="nav-link active" href="index.html">
-                <i class="bi bi-house-door-fill me-2"></i>Home
-              </a>
+              <a class="nav-link" href="index.html" aria-current="page"><i class="bi bi-house-door-fill me-2"></i>Home</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#about">
-                <i class="bi bi-info-circle-fill me-2"></i>About us
-              </a>
+              <a class="nav-link" href="#about"><i class="bi bi-info-circle-fill me-2"></i>About us</a>
             </li>
             <li class="nav-item">
-              <a class="nav-link" href="#contact">
-                <i class="bi bi-envelope-fill me-2"></i>Contact
-              </a>
+              <a class="nav-link" href="#contact"><i class="bi bi-envelope-fill me-2"></i>Contact</a>
             </li>
-            <li class="nav-item ms-lg-3">
-              <a href="#Destinations" class="btn btn-primary rounded-pill btn-book-now">
+            <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+              <a class="btn btn-primary rounded-pill px-4" href="#destinations">
                 <i class="bi bi-calendar-check me-2"></i>Book Now
               </a>
             </li>
@@ -307,849 +63,427 @@
     </nav>
   </header>
 
-  <!-- Hero Video Section -->
   <main>
-    <section class="hero-section position-relative">
-      <div class="bgvideo">
-        <video id="heroVideo" autoplay muted loop playsinline preload="auto">
-          <source src="https://videos.pexels.com/video-files/6362617/6362617-uhd_2560_1440_25fps.mp4" type="video/mp4">
-          Your browser does not support the video tag.
-        </video>
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline preload="metadata" data-playback-rate="3"
+        aria-hidden="true">
+        <source src="https://videos.pexels.com/video-files/6362617/6362617-uhd_2560_1440_25fps.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-content">
+        <h1 class="mb-3">Discover Czech Republic's Hidden Gems</h1>
+        <p class="lead mb-0">Private day trips from Prague tailored just for you</p>
 
-        <!-- Контент поверх видео -->
-        <div class="video-overlay d-flex flex-column justify-content-center align-items-center text-center text-white">
-          <h1 class="mb-3">Discover Czech Republic's Hidden Gems</h1>
-          <p class="lead mb-4">Private day trips from Prague tailored just for you</p>
-
-          <!-- Форма под текстом -->
-          <form id="tripForm" class="trip-form d-flex flex-wrap justify-content-center align-items-center gap-2">
-            <select id="tripSelect" class="form-select trip-select" name="trip" required>
-              <option value="" selected disabled>Where would you like to go?</option>
-              <option value="prague-karl-pilsen.html">Prague to Karlštejn & Pilsen</option>
-              <option value="prague-moravia.html">Prague to Moravia</option>
-              <option value="prague-dresden.html">Prague to Dresden</option>
-              <option value="prague-konopiste.html">Prague to Konopiště</option>
-              <option value="prague-krumlov.html">Prague to Český Krumlov</option>
-              <option value="prague-karl.html">Prague to Karlštejn Castle</option>
-              <option value="prague-kutna.html">Prague to Kutna Hora</option>
-              <option value="prague-pilsen.html">Prague to Pilsen</option>
-            </select>
-            <button type="submit" class="btn btn-primary trip-btn">
-              <i class="bi bi-search me-1"></i>Search
-            </button>
-          </form>
-        </div>
+        <form id="tripForm" class="trip-form d-flex flex-column flex-sm-row gap-2">
+          <label class="visually-hidden" for="tripSelect">Choose a trip</label>
+          <select id="tripSelect" class="form-select" name="trip" required>
+            <option value="" selected disabled>Where would you like to go?</option>
+            <option value="prague-karl-pilsen.html">Prague to Karlštejn &amp; Pilsen</option>
+            <option value="prague-moravia.html">Prague to Moravia</option>
+            <option value="prague-dresden.html">Prague to Dresden</option>
+            <option value="prague-konopiste.html">Prague to Konopiště</option>
+            <option value="prague-krumlov.html">Prague to Český Krumlov</option>
+            <option value="prague-karl.html">Prague to Karlštejn Castle</option>
+            <option value="prague-kutna.html">Prague to Kutná Hora</option>
+            <option value="prague-pilsen.html">Prague to Pilsen</option>
+          </select>
+          <button type="submit" class="btn btn-primary px-4"><i class="bi bi-search me-1"></i>Search</button>
+        </form>
       </div>
     </section>
 
-    <!-- Cards Section -->
-    <section class="container-fluid py-5" style="background: #f8fafc;">
+    <section class="section-muted py-5" id="destinations">
       <div class="container">
-        <h2 class="text-center mb-5 fw-bold" id="Destinations" style="color: var(--text-color);">Popular Destinations
-        </h2>
+        <h2 class="text-center fw-bold mb-5">Popular Destinations</h2>
         <div class="row g-4">
-          <!-- Card 1 -->
 
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100 clickable-card" data-href="prague-krumlov.html" style="cursor: pointer;">
-
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/82/a7/7e.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b4/f6/9e.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/68/e6.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                  <span class="badge bg-primary px-3 py-2 rounded-pill">Most Popular</span>
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/82/a7/7e.jpg" alt="Český Krumlov" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b4/f6/9e.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/68/e6.jpg" alt="" loading="lazy" />
+                <span class="badge badge-corner bg-primary px-3 py-2 rounded-pill">Most Popular</span>
               </div>
-              <div class="card-body p-4">
-
-                <h5 class="card-title fw-bold mb-3">Český Krumlov: Private Day Trip from Prague</h5>
-                <p class="card-text text-secondary mb-4" style="text-align: justify;">Step into a fairytale on this
-                  private day trip to Český
-                  Krumlov
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-krumlov.html">Český Krumlov: Private Day Trip from Prague</a>
+                </h3>
+                <p class="card-text text-secondary">Step into a fairytale on this private day trip to Český Krumlov
                   – a UNESCO-listed medieval gem where history meets flavor.</p>
-                <div class="d-flex justify-content-between align-items-center">
-                  <a href="prague-krumlov.html#booking-form-krumlov" class="btn btn-primary book-now-btn">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 52 €/per</span>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
+                  <a href="prague-krumlov.html#booking-form-krumlov" class="btn btn-primary">Book Now</a>
+                  <span class="price-from">From 52 € / person</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
-
-          <!-- Card 2 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
-            <div class="card h-100 clickable-card" data-href="prague-moravia.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/4f/75/03.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/4f/7f/d4.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/4f/be/85.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                  <span class="badge bg-accent px-3 py-2 rounded-pill" style="background: var(--accent-color)">Best
-                    Value</span>
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/4f/75/03.jpg" alt="Mikulov and Lednice in South Moravia" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/4f/7f/d4.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/4f/be/85.jpg" alt="" loading="lazy" />
+                <span class="badge badge-corner px-3 py-2 rounded-pill text-bg-warning">Best Value</span>
               </div>
-              <div class="card-body p-4">
-
-                <h5 class="card-title fw-bold mb-3">Taste of Moravia</h5>
-                <p class="card-text text-secondary mb-4">Explore Mikulov and Lednice with private transport and wine
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-moravia.html">Taste of Moravia</a>
+                </h3>
+                <p class="card-text text-secondary">Explore Mikulov and Lednice with private transport and wine
                   tasting.</p>
-                <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-moravia.html#booking-form-moravia" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 57 €/per</span>
+                  <span class="price-from">From 57 € / person</span>
                 </div>
-
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 3 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
-            <div class="card h-100 clickable-card" data-href="prague-dresden.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/85/e2/23.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/85/e2/25.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/85/e2/26.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                  <span class="badge bg-secondary px-3 py-2 rounded-pill">Featured</span>
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/85/e2/23.jpg" alt="Bastei Bridge in Saxon Switzerland" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/85/e2/25.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/85/e2/26.jpg" alt="" loading="lazy" />
+                <span class="badge badge-corner bg-secondary px-3 py-2 rounded-pill">Featured</span>
               </div>
-              <div class="card-body p-4">
-
-                <h5 class="card-title fw-bold mb-3">Dresden & Bastei Bridge</h5>
-                <p class="card-text text-secondary mb-4">Visit Saxon Switzerland National Park and explore Dresden in
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-dresden.html">Dresden &amp; Bastei Bridge</a>
+                </h3>
+                <p class="card-text text-secondary">Visit Saxon Switzerland National Park and explore Dresden in
                   one day.</p>
-                <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-dresden.html#booking-form-dresden" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 52 €/per</span>
+                  <span class="price-from">From 52 € / person</span>
                 </div>
-
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 4 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100 clickable-card" data-href="prague-konopiste.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/51/bf/64.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/51/ee/88.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/51/f0/7f.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/51/bf/64.jpg" alt="Konopiště Castle" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/51/ee/88.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/51/f0/7f.jpg" alt="" loading="lazy" />
               </div>
-              <div class="card-body p-4">
-                <h5 class="card-title fw-bold mb-3">Private Tour to Konopiste Castle from Prague Admission Included</h5>
-                <p class="card-text text-secondary mb-4" style="text-align: justify;">Trip to Konopiště Castle is a
-                  fantastic way to step into
-                  history, explore beautiful landscapes, and immerse yourself in the rich cultural heritage of the Czech
-                  Republic.</p>
-                <div class="d-flex justify-content-between align-items-center">
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-konopiste.html">Private Tour to Konopiště Castle from Prague,
+                    Admission Included</a>
+                </h3>
+                <p class="card-text text-secondary">A trip to Konopiště Castle is a fantastic way to step into
+                  history, explore beautiful landscapes, and immerse yourself in the rich cultural heritage of the
+                  Czech Republic.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-konopiste.html#booking-form-konopiste" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 47 €/per</span>
+                  <span class="price-from">From 47 € / person</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 5 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100 clickable-card" data-href="prague-kutna.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/2b/4c.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/81/9b/26.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="static/images/kutna.jpeg" class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/2b/4c.jpg" alt="Kutná Hora" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/81/9b/26.jpg" alt="" loading="lazy" />
+                <img src="static/images/kutna.jpeg" alt="" loading="lazy" />
               </div>
-              <div class="card-body p-4">
-                <h5 class="card-title fw-bold mb-3">Private Tour from Prague to Kutna Hora with Admission and Lunch</h5>
-                <p class="card-text text-secondary mb-4" style="text-align: justify;">Escape the crowds of Prague and
-                  step into the magic of Kutna
-                  Hora, a UNESCO World Heritage Site bursting with history, mystery, and jaw-dropping architecture.</p>
-                <div class="d-flex justify-content-between align-items-center">
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-kutna.html">Private Tour from Prague to Kutná Hora with
+                    Admission and Lunch</a>
+                </h3>
+                <p class="card-text text-secondary">Escape the crowds of Prague and step into the magic of Kutná
+                  Hora, a UNESCO World Heritage Site bursting with history, mystery, and jaw-dropping
+                  architecture.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-kutna.html#booking-form-kutna" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 184 €/per</span>
+                  <span class="price-from">From 184 € / person</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 6 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100 clickable-card" data-href="prague-karl-pilsen.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/5e/d0.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/62/d4.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/50/c1/f5.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/5e/d0.jpg" alt="Karlštejn Castle" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/62/d4.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/50/c1/f5.jpg" alt="" loading="lazy" />
               </div>
-              <div class="card-body p-4">
-                <h5 class="card-title fw-bold mb-3">Karlštejn Сastle & Pilsen</h5>
-                <p class="card-text text-secondary mb-4">Enjoy a seamless day trip with a private guide and door-to-door
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-karl-pilsen.html">Karlštejn Castle &amp; Pilsen</a>
+                </h3>
+                <p class="card-text text-secondary">Enjoy a seamless day trip with a private guide and door-to-door
                   service.</p>
-                <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-karl-pilsen.html#booking-form-karl-pilsen" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 45 €/per</span>
+                  <span class="price-from">From 45 € / person</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 7 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100 clickable-card" data-href="prague-karl.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/55/fe.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/13/64/0b/a0.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/13/9a/64/f0.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/b6/55/fe.jpg" alt="Karlštejn Castle" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/13/64/0b/a0.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/13/9a/64/f0.jpg" alt="" loading="lazy" />
               </div>
-              <div class="card-body p-4">
-                <h5 class="card-title fw-bold mb-3">Private Tour of Karlštejn Castle with Admission Ticket Included</h5>
-                <p class="card-text text-secondary mb-4" style="text-align: justify;">Escape Prague for a few hours on
-                  this guided private half-day
-                  trip to Karlštejn Castle, including admission to the exclusive "Imperial Residence of Charles IV
-                  Tour".</p>
-                <div class="d-flex justify-content-between align-items-center">
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-karl.html">Private Tour of Karlštejn Castle with Admission
+                    Ticket Included</a>
+                </h3>
+                <p class="card-text text-secondary">Escape Prague for a few hours on this guided private half-day
+                  trip to Karlštejn Castle, including admission to the exclusive “Imperial Residence of Charles IV”
+                  tour.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-karl.html#booking-form-karl" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 45 €/per</span>
+                  <span class="price-from">From 45 € / person</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 8 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100 clickable-card" data-href="prague-pilsen.html" style="cursor: pointer;">
-              <div class="position-relative">
-                <div class="auto-carousel" style="height: 250px; overflow: hidden;">
-                  <img src="https://www.visitplzen.eu/app/themes/visitplzen/assets/images/hero/bottom.webp"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 1; transition: opacity 1s;">
-                  <img
-                    src="https://as2.ftcdn.net/v2/jpg/03/02/42/67/1000_F_302426755_i9C8OuPlgfzYozFufdnsmaMJ6hh7B4Lj.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                  <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/80/c6/b2.jpg"
-                    class="carousel-img"
-                    style="height: 250px; object-fit: cover; width: 100%; position: absolute; left: 0; top: 0; opacity: 0; transition: opacity 1s;">
-                </div>
-                <div class="position-absolute top-0 end-0 m-3">
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://www.visitplzen.eu/app/themes/visitplzen/assets/images/hero/bottom.webp" alt="Pilsen" loading="lazy" />
+                <img src="https://as2.ftcdn.net/v2/jpg/03/02/42/67/1000_F_302426755_i9C8OuPlgfzYozFufdnsmaMJ6hh7B4Lj.jpg" alt="" loading="lazy" />
+                <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/80/c6/b2.jpg" alt="" loading="lazy" />
               </div>
-              <div class="card-body p-4">
-                <h5 class="card-title fw-bold mb-3">The Authentic Pilsen Experience: Private tour with Local Cuisine
-                </h5>
-                <div class="card-text text-secondary mb-4" style="text-align: justify;">
-                  <p>Set off on a memorable private journey from Prague to Pilsen, where rich history, vibrant culture,
-                    and legendary beer come together.</p>
-                </div>
-                <div class="d-flex justify-content-between align-items-center">
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">
+                  <a class="stretched-link" href="prague-pilsen.html">The Authentic Pilsen Experience: Private Tour
+                    with Local Cuisine</a>
+                </h3>
+                <p class="card-text text-secondary">Set off on a memorable private journey from Prague to Pilsen,
+                  where rich history, vibrant culture, and legendary beer come together.</p>
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <a href="prague-pilsen.html#booking-form-pilsen" class="btn btn-primary">Book Now</a>
-                  <span class="fs-5 fw-bold text-primary">From 45 €/per</span>
+                  <span class="price-from">From 45 € / person</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
 
-          <!-- Card 10 -->
-          <div class="col-lg-4 col-md-6" data-aos="fade-up">
-            <div class="card h-100">
-              <div class="position-relative">
-                <img
-                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Hrad_Trosky%2C_leteck%C3%BD_sn%C3%ADmek.jpg/1280px-Hrad_Trosky%2C_leteck%C3%BD_sn%C3%ADmek.jpg"
-                  class="card-img-top" alt="Upcoming Tour"
-                  style="height: 250px; object-fit: cover; filter: brightness(0.5);" />
-                <div class="position-absolute top-0 end-0 m-3">
-                  <span class="badge bg-secondary px-3 py-2 rounded-pill">Upcoming Tour</span>
-                </div>
+          <div class="col-lg-4 col-md-6" data-reveal>
+            <article class="card tour-tile is-upcoming h-100">
+              <div class="fade-gallery">
+                <img class="is-active" src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Hrad_Trosky%2C_leteck%C3%BD_sn%C3%ADmek.jpg/1280px-Hrad_Trosky%2C_leteck%C3%BD_sn%C3%ADmek.jpg"
+                  alt="Trosky Castle from the air" loading="lazy" />
+                <span class="badge badge-corner bg-secondary px-3 py-2 rounded-pill">Upcoming Tour</span>
               </div>
-              <div class="card-body p-4">
-                <h5 class="card-title fw-bold mb-3">Prague to Trosky Сastle: Private Day Trip</h5>
-                <p class="card-text text-secondary mb-4" style="text-align: justify;">Uncover the mystery of the Bohemian Paradise on this private
-                  day tour.
-                  Explore the iconic twin towers of Trosky Castle, walk through fairytale landscapes, and enjoy a
+              <div class="card-body d-flex flex-column p-4">
+                <h3 class="card-title h5 fw-bold">Prague to Trosky Castle: Private Day Trip</h3>
+                <p class="card-text text-secondary">Uncover the mystery of the Bohemian Paradise on this private day
+                  tour. Explore the iconic twin towers of Trosky Castle, walk through fairytale landscapes, and enjoy a
                   traditional Czech lunch in a charming countryside village.</p>
-                <div class="d-flex justify-content-between align-items-center">
+                <div class="d-flex justify-content-between align-items-center mt-auto">
                   <button class="btn btn-secondary" disabled>Coming Soon</button>
-                  <span class="fs-5 fw-bold text-secondary">Price TBA</span>
+                  <span class="price-from text-secondary">Price TBA</span>
                 </div>
               </div>
-            </div>
+            </article>
           </div>
+
         </div>
       </div>
     </section>
 
-          <!-- About Us Section -->
     <section id="about" class="py-5">
       <div class="container">
         <div class="row align-items-center g-5">
-          <div class="col-lg-6" data-aos="fade-right">
+          <div class="col-lg-6" data-reveal>
             <div class="position-relative">
               <img src="https://media-cdn.tripadvisor.com/media/attractions-splice-spp-720x480/15/90/c6/ce.jpg"
-                class="img-fluid rounded-4 shadow-lg" alt="Tour guide showing Prague"
-                style="object-fit: cover; height: 600px; width: 100%;">
-              <div class="position-absolute bottom-0 end-0 p-4">
-                <div class="bg-white rounded-4 shadow-lg p-4 mb-n5 me-n5">
-                  <div class="d-flex align-items-center gap-3">
-                    <div class="text-primary">
-                      <i class="bi bi-trophy-fill fs-1"></i>
-                    </div>
-                    <div>
-                      <h4 class="fw-bold mb-1">5+ Years</h4>
-                      <p class="text-secondary mb-0">Of Excellence</p>
-                    </div>
-                  </div>
+                class="about-photo rounded-4 shadow-lg" alt="Our guide showing travelers around" loading="lazy" />
+              <div class="about-badge bg-white rounded-4 shadow-lg p-4 d-flex align-items-center gap-3">
+                <i class="bi bi-trophy-fill fs-1 text-primary"></i>
+                <div>
+                  <p class="h4 fw-bold mb-0">5+ Years</p>
+                  <p class="text-secondary mb-0">Of Excellence</p>
                 </div>
               </div>
             </div>
           </div>
-          <div class="col-lg-6" data-aos="fade-left">
-            <div class="ps-lg-5">
-              <h6 class="text-primary fw-bold mb-3">ABOUT US</h6>
-              <h2 class="fw-bold mb-4" style="font-size: 2.5rem;">Your Gateway to Authentic Czech Experiences</h2>
-              <div class="text-secondary mb-4 fs-5 fw-bold" style="text-align: justify;">
-                <p>Hello travelers! We are Filip and Juraj – longtime friends and the founders of Czech it out. After
-                  two
-                  years of leading guided tours for a private company across Central Europe – and receiving over 200
-                  five-star reviews – we decided it was time to follow our dream and start our own business.</p>
-
-                <p>Czech it out offers private guided tours from Prague to some of the most beautiful historical and
-                  cultural heritage sites in the Czech Republic and beyond.</p>
-
-                <p>We're passionate about sharing the rich stories, hidden gems, and unforgettable experiences of this
-                  amazing region.</p>
-
-                <p>We can't wait to meet you and show you around this beautiful country. Let's Czech it out together!
-                </p>
-              </div>
-
-              <div class="row g-4 mb-4">
-                <div class="col-sm-6">
-                  <div class="d-flex align-items-center gap-3">
-                    <div class="icon-box bg-primary bg-opacity-10 rounded-3 p-3">
-                      <i class="bi bi-people-fill text-primary fs-4"></i>
-                    </div>
-                    <div>
-                      <h5 class="fw-bold mb-1">Expert Guides</h5>
-                      <p class="text-secondary mb-0">Local knowledge</p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-sm-6">
-                  <div class="d-flex align-items-center gap-3">
-                    <div class="icon-box bg-primary bg-opacity-10 rounded-3 p-3">
-                      <i class="bi bi-clock-fill text-primary fs-4"></i>
-                    </div>
-                    <div>
-                      <h5 class="fw-bold mb-1">Flexible Tours</h5>
-                      <p class="text-secondary mb-0">Your pace</p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-sm-6">
-                  <div class="d-flex align-items-center gap-3">
-                    <div class="icon-box bg-primary bg-opacity-10 rounded-3 p-3">
-                      <i class="bi bi-shield-check text-primary fs-4"></i>
-                    </div>
-                    <div>
-                      <h5 class="fw-bold mb-1">Safe Travel</h5>
-                      <p class="text-secondary mb-0">Secured trips</p>
-                    </div>
-                  </div>
-                </div>
-                <div class="col-sm-6">
-                  <div class="d-flex align-items-center gap-3">
-                    <div class="icon-box bg-primary bg-opacity-10 rounded-3 p-3">
-                      <i class="bi bi-heart-fill text-primary fs-4"></i>
-                    </div>
-                    <div>
-                      <h5 class="fw-bold mb-1">Personalized</h5>
-                      <p class="text-secondary mb-0">Custom experience</p>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <a href="#Destinations" class="btn btn-primary btn-lg rounded-pill">
-                Start Your Journey <i class="bi bi-arrow-right ms-2"></i>
-              </a>
+          <div class="col-lg-6" data-reveal>
+            <p class="eyebrow mb-2">About us</p>
+            <h2 class="display-6 fw-bold mb-4">Your Gateway to Authentic Czech Experiences</h2>
+            <div class="text-secondary fs-5 mb-4">
+              <p>Hello travelers! We are Filip and Juraj – longtime friends and the founders of Czech it out. After
+                two years of leading guided tours for a private company across Central Europe – and receiving over
+                200 five-star reviews – we decided it was time to follow our dream and start our own business.</p>
+              <p>Czech it out offers private guided tours from Prague to some of the most beautiful historical and
+                cultural heritage sites in the Czech Republic and beyond.</p>
+              <p>We're passionate about sharing the rich stories, hidden gems, and unforgettable experiences of this
+                amazing region.</p>
+              <p>We can't wait to meet you and show you around this beautiful country. Let's Czech it out
+                together!</p>
             </div>
+
+            <ul class="row g-4 list-unstyled mb-4">
+              <li class="col-sm-6 d-flex align-items-center gap-3">
+                <span class="feature-icon"><i class="bi bi-people-fill"></i></span>
+                <span><strong class="d-block">Expert Guides</strong><span class="text-secondary">Local knowledge</span></span>
+              </li>
+              <li class="col-sm-6 d-flex align-items-center gap-3">
+                <span class="feature-icon"><i class="bi bi-clock-fill"></i></span>
+                <span><strong class="d-block">Flexible Tours</strong><span class="text-secondary">Your pace</span></span>
+              </li>
+              <li class="col-sm-6 d-flex align-items-center gap-3">
+                <span class="feature-icon"><i class="bi bi-shield-check"></i></span>
+                <span><strong class="d-block">Safe Travel</strong><span class="text-secondary">Secured trips</span></span>
+              </li>
+              <li class="col-sm-6 d-flex align-items-center gap-3">
+                <span class="feature-icon"><i class="bi bi-heart-fill"></i></span>
+                <span><strong class="d-block">Personalized</strong><span class="text-secondary">Custom experience</span></span>
+              </li>
+            </ul>
+
+            <a href="#destinations" class="btn btn-primary btn-lg rounded-pill">
+              Start Your Journey <i class="bi bi-arrow-right ms-2"></i>
+            </a>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Testimonials -->
-    <section class="testimonial-section py-5"
-      style="background: linear-gradient(to bottom, #ffffff, #ffffff);max-width: 800px; margin: 0 auto;">
+    <section class="section-muted py-5" aria-labelledby="reviews-title">
       <div class="container">
-        <div class="text-center mb-5">
-          <h6 class="text-primary fw-bold mb-2">TESTIMONIALS</h6>
-          <h2 class="fw-bold mb-3" style="color: var(--text-color);">What Our Travelers Say</h2>
-          <div class="mx-auto" style="max-width: 600px;">
-            <p class="text-secondary">Discover why travelers choose us for their Czech adventures. Real stories from
-              real people who've experienced our tours.</p>
-          </div>
+        <div class="text-center mx-auto mb-4" style="max-width: 600px">
+          <p class="eyebrow mb-2">Testimonials</p>
+          <h2 id="reviews-title" class="fw-bold mb-3">What Our Travelers Say</h2>
+          <p class="text-secondary">Discover why travelers choose us for their Czech adventures. Real stories from
+            real people who've experienced our tours.</p>
         </div>
 
-        <div class="position-relative">
-          <div id="testimonialCarousel" class="carousel slide" data-bs-ride="carousel">
-            <div class="carousel-inner">
-              <!-- Testimonial 1 -->
-              <div class="carousel-item active" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 800px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 1"
-                          style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Michael, Canada</h5>
-                        <p class="text-secondary mb-2">Český Krumlov: Private day trip from Prague.</p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">"This was a great trip to a
-                      beautiful medieval town. Juri
-                      our tour guide was very nice and professional. I would recommend this tour as not only learn about
-                      the town but you can take stunning pics on this tour. Thank you Juri."</p>
-                  </div>
-                </div>
-              </div>
+        <div class="reviews" tabindex="0" aria-label="Traveler reviews, scroll sideways for more">
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Michael, Canada</strong><br /><small class="text-secondary">Český Krumlov: Private day trip from Prague</small></figcaption>
+            <blockquote>“This was a great trip to a beautiful medieval town. Juri our tour guide was very nice and
+              professional. I would recommend this tour as not only learn about the town but you can take stunning
+              pics on this tour. Thank you Juri.”</blockquote>
+          </figure>
 
-              <!-- Testimonial 2 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 800px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 2"
-                          style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Patrick, USA</h5>
-                        <p class="text-secondary mb-2" style="text-align: justify;">Dresden & Bastei Bridge: Private Day
-                          Trip to Germany from Prague
-                        </p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">"Filip did a great job of
-                      guiding us around both the
-                      national park and Dresden. He had a good mix of historical and contemporary knowledge and was very
-                      pleasant to spend the day with. He was very communicative before picking us up and gave us plenty
-                      of time to ask questions or explore."</p>
-                  </div>
-                </div>
-              </div>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Patrick, USA</strong><br /><small class="text-secondary">Dresden &amp; Bastei Bridge: Private Day Trip to Germany from Prague</small></figcaption>
+            <blockquote>“Filip did a great job of guiding us around both the national park and Dresden. He had a good
+              mix of historical and contemporary knowledge and was very pleasant to spend the day with. He was very
+              communicative before picking us up and gave us plenty of time to ask questions or explore.”</blockquote>
+          </figure>
 
-              <!-- Testimonial 3 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 1000px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 3"
-                          style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Larry, USA</h5>
-                        <p class="text-secondary mb-2">Konopiste Castle</p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">
-                      "We had a great time touring the castle with George (Uri) . Great guide, great adventure. We
-                      enjoyed that the castle was not overly crowded, as well as the lunch in the hunting lodge. The
-                      armory and hunting weapon collection was totally amazing and very under rated. This castle is
-                      totally worth visiting, and taking this tour is highly recommended. Two thumbs up to George !"</p>
-                  </div>
-                </div>
-              </div>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Larry, USA</strong><br /><small class="text-secondary">Konopiště Castle</small></figcaption>
+            <blockquote>“We had a great time touring the castle with George (Uri). Great guide, great adventure. We
+              enjoyed that the castle was not overly crowded, as well as the lunch in the hunting lodge. The armory
+              and hunting weapon collection was totally amazing and very under rated. This castle is totally worth
+              visiting, and taking this tour is highly recommended. Two thumbs up to George!”</blockquote>
+          </figure>
 
-              <!-- Testimonial 4 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 1000px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 3"
-                          style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Francisco, USA</h5>
-                        <p class="text-secondary mb-2">Private Tour of Karlstejn Castle with Admission Ticket Included
-                        </p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">
-                      "Juraj (Yoo-Ray) is a great guide. He picked me up promptly and provided snacks and refreshments
-                      for the drive to Karlstejn castle. He provided a bit of background and then walked me to the intro
-                      video showing in the castle. He is a very good and safe driver, which is good because we
-                      encountered some crazy drivers in the town close to the castle."</p>
-                  </div>
-                </div>
-              </div>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Francisco, USA</strong><br /><small class="text-secondary">Private Tour of Karlštejn Castle with Admission Ticket Included</small></figcaption>
+            <blockquote>“Juraj (Yoo-Ray) is a great guide. He picked me up promptly and provided snacks and
+              refreshments for the drive to Karlstejn castle. He provided a bit of background and then walked me to
+              the intro video showing in the castle. He is a very good and safe driver, which is good because we
+              encountered some crazy drivers in the town close to the castle.”</blockquote>
+          </figure>
 
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Frederique, USA</strong><br /><small class="text-secondary">Private Tour to Konopiště Castle from Prague, Admission Included</small></figcaption>
+            <blockquote>“We had a wonderful time touring Konopiste Castle with our guide Juraj. From the moment we
+              step in the car, we were greet with snacks and fresh bottles of water. The drive was great and our
+              guide provided us with a lot of interesting facts about the region and the castle as well. The tour
+              itself was very interesting, it is a very beautiful castle. After the tour, we took a lunch at the
+              little restaurant, everything was delicious. We had a very great day, despite the gloomy weather. We
+              would 100% recommand!”</blockquote>
+          </figure>
 
-              <!-- Testimonial 5 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 1000px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 3"
-                            style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Frederique, USA</h5>
-                        <p class="text-secondary mb-2">Private Tour to Konopiste Castle from Prague Admission Included
-                        </p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">
-                      "We had a wonderful time touring Konopiste Castle with our guide Juraj. From the moment we step in
-                      the car, we were greet with snacks and fresh bottles of water. The drive was great and our guide
-                      provided us with a lot of interesting facts about the region and the castle as well. The tour
-                      itself
-                      was very interesting, it is a very beautiful castle. After the tour, we took a lunch at the little
-                      restaurant, everything was delicious. We had a very great day, despite the gloomy weather. We
-                      would
-                      100% recommand!"</p>
-                  </div>
-                </div>
-              </div>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Louise, USA</strong><br /><small class="text-secondary">Dresden &amp; Bastei Bridge: Private Day Trip to Germany from Prague</small></figcaption>
+            <blockquote>“Amazing experience, the guide was very helpful and knowledgeable. He made sure I enjoyed my
+              trip. Filip was my guide.”</blockquote>
+          </figure>
 
-              <!-- Testimonial 6 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 1000px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 3"
-                            style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Louise, USA</h5>
-                        <p class="text-secondary mb-2">Dresden & Bastei Bridge: Private Day Trip to Germany from Prague
-                        </p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">
-                      Amazing experience, the guide was very helpful and knowledgeable. He made sure I enjoyed my trip.
-                      Filip was my guide.</p>
-                  </div>
-                </div>
-              </div>
-              <!-- Testimonial 7 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 1000px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 3"
-                            style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">"Wonderful visit to Bastei Bridge and Dresden"</h5>
-                        <p class="text-secondary mb-2">Dresden & Bastei Bridge: Private Day Trip to Germany from Prague
-                        </p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">
-                      We had a fantastic trip to Bastei Bridge and Dresden with my husband. Filip was an excellent host
-                      and guide – knowledgeable, engaging, and clearly passionate about the history of the places we
-                      visited. The day moved at a relaxed and enjoyable pace, and we truly appreciated his company.
-                      Filip is also a safe and confident driver, which made the experience even more comfortable. We
-                      especially enjoyed our conversations about Canada and sports (including hockey!), which added a
-                      personal and friendly touch to the tour.
-                      We highly recommend booking this tour with Filip – you won’t be disappointed!</p>
-                  </div>
-                </div>
-              </div>
-              <!-- Testimonial 8 -->
-              <div class="carousel-item" data-bs-interval="5000">
-                <div class="testimonial-card mx-auto" style="max-width: 1000px;">
-                  <div class="bg-white rounded-4 p-4 p-md-5 shadow-sm">
-                    <div class="d-flex flex-column flex-md-row gap-4 align-items-center mb-4">
-                      <div class="position-relative">
-                        <!-- <img src="static/images/reviewKarl.png" class="rounded-circle" alt="Review 3"
-                            style="width: 100px; height: 100px; object-fit: cover; border: 3px solid var(--primary-color);"> -->
-                        <div class="position-absolute bottom-0 end-0">
-                          <!-- <div class="bg-primary rounded-circle p-2"> -->
-                          <i class="bi bi-quote text-white fs-4"></i>
-                          <!-- </div> -->
-                        </div>
-                      </div>
-                      <div class="text-center text-md-start">
-                        <h5 class="fw-bold mb-1">Linda, USA</h5>
-                        <p class="text-secondary mb-2">Private Tour of Karlstejn Castle with Admission Ticket Included
-                        </p>
-                        <div class="rating">
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                          <i class="bi bi-star-fill text-warning"></i>
-                        </div>
-                      </div>
-                    </div>
-                    <p class="mb-0 text-secondary fst-italic" style="text-align: justify;">
-                      Yuri our driver and guide was exceptional. Very knowledgeable about Czech history as well as the
-                      castle. Why go on a group tour when you can book Yuri for a private tour for just a few dollars
-                      more.</p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>“Wonderful visit to Bastei Bridge and Dresden”</strong><br /><small class="text-secondary">Dresden &amp; Bastei Bridge: Private Day Trip to Germany from Prague</small></figcaption>
+            <blockquote>“We had a fantastic trip to Bastei Bridge and Dresden with my husband. Filip was an
+              excellent host and guide – knowledgeable, engaging, and clearly passionate about the history of the
+              places we visited. The day moved at a relaxed and enjoyable pace, and we truly appreciated his company.
+              Filip is also a safe and confident driver, which made the experience even more comfortable. We
+              especially enjoyed our conversations about Canada and sports (including hockey!), which added a
+              personal and friendly touch to the tour. We highly recommend booking this tour with Filip – you won’t
+              be disappointed!”</blockquote>
+          </figure>
 
-          <!-- Navigation Arrows -->
-          <div class="carousel-controls">
-            <button class="carousel-control-prev" type="button" data-bs-target="#testimonialCarousel"
-              data-bs-slide="prev" style="width: auto; left: -50px;">
-              <span class="carousel-control-prev-icon bg-primary p-2 rounded-circle" aria-hidden="true"></span>
-              <span class="visually-hidden">Previous</span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#testimonialCarousel"
-              data-bs-slide="next" style="width: auto; right: -50px;">
-              <span class="carousel-control-next-icon bg-primary p-2 rounded-circle" aria-hidden="true"></span>
-              <span class="visually-hidden">Next</span>
-            </button>
-          </div>
-
-          
+          <figure class="review">
+            <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+            <figcaption><strong>Linda, USA</strong><br /><small class="text-secondary">Private Tour of Karlštejn Castle with Admission Ticket Included</small></figcaption>
+            <blockquote>“Yuri our driver and guide was exceptional. Very knowledgeable about Czech history as well as
+              the castle. Why go on a group tour when you can book Yuri for a private tour for just a few dollars
+              more.”</blockquote>
+          </figure>
         </div>
-      </div>
       </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="py-5 bg-dark text-light" id="contact">
-      <div class="container text-center">
-        <div class="row g-4">
-          <div class="col-lg-4 col-md-6">
-            <h5 class="fw-bold mb-4">Contact Us</h5>
-            <div class="mb-2">
-              <i class="bi bi-envelope-fill text-primary me-2"></i>
-              info@czio.cz
-            </div>
-            <div>
-              <i class="bi bi-telephone-fill text-primary me-2"></i>
-              +420 702 084 530 Juraj Martiník<br>
-              <i class="bi bi-telephone-fill text-primary me-2"></i>
-              +420 702 084 531 Filip Marek
-            </div>
-          </div>
-          <div class="col-lg-4 col-md-6">
-            <h5 class="fw-bold mb-4">Follow Us</h5>
-            <a href="https://www.instagram.com/czechitout.official?utm_source=qr&igsh=eHFsNW1vdzVuZTh3"
-              class="text-light fs-4 mx-2 text-decoration-none">
+  <footer class="site-footer py-5" id="contact">
+    <div class="container text-center">
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <h2 class="h5 fw-bold mb-4">Contact Us</h2>
+          <p class="mb-2">
+            <i class="bi bi-envelope-fill text-primary me-2"></i><a href="mailto:info@czio.cz">info@czio.cz</a>
+          </p>
+          <p class="mb-2">
+            <i class="bi bi-telephone-fill text-primary me-2"></i><a href="tel:+420702084530">+420 702 084 530</a> Juraj Martiník
+          </p>
+          <p class="mb-0">
+            <i class="bi bi-telephone-fill text-primary me-2"></i><a href="tel:+420702084531">+420 702 084 531</a> Filip Marek
+          </p>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <h2 class="h5 fw-bold mb-4">Follow Us</h2>
+          <div class="social">
+            <a href="https://www.instagram.com/czechitout.official" target="_blank" rel="noopener" aria-label="Instagram">
               <i class="bi bi-instagram"></i>
             </a>
-            <a href="https://wa.me/+420702084530" class="text-light fs-4 mx-2 text-decoration-none">
+            <a href="https://wa.me/420702084530" target="_blank" rel="noopener" aria-label="WhatsApp">
               <i class="bi bi-whatsapp"></i>
             </a>
           </div>
-          <div class="col-lg-4 col-md-6">
-            <h5 class="fw-bold mb-4">Quick Links</h5>
-            <a href="index.html" class="text-light d-block mb-2 text-decoration-none">
-              <i class="bi bi-chevron-right me-2"></i>Home
-            </a>
-            <a href="index.html#about" class="text-light d-block text-decoration-none">
-              <i class="bi bi-chevron-right me-2"></i>About us
-            </a>
-          </div>
         </div>
-        <hr class="border-light my-4" />
-        <p class="mb-0">&copy; 2025 Czech it out. All rights reserved.</p>
+        <div class="col-lg-4">
+          <h2 class="h5 fw-bold mb-4">Quick Links</h2>
+          <a href="index.html" class="d-block mb-2"><i class="bi bi-chevron-right me-2"></i>Home</a>
+          <a href="index.html#destinations" class="d-block mb-2"><i class="bi bi-chevron-right me-2"></i>Tours</a>
+          <a href="index.html#about" class="d-block"><i class="bi bi-chevron-right me-2"></i>About us</a>
+        </div>
       </div>
-    </footer>
+      <hr class="my-4" />
+      <p class="mb-0">&copy; <span data-year>2025</span> Czech it out. All rights reserved.</p>
+    </div>
+  </footer>
 
-    <!-- Scripts -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"
-      defer></script>
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js" defer></script>
-    <script>
-      document.addEventListener("DOMContentLoaded", function () {
-        AOS.init({ duration: 1000, once: true });
-
-        // Set video playback speed
-        const heroVideo = document.getElementById('heroVideo');
-        if (heroVideo) {
-          heroVideo.playbackRate = 3;
-        }
-      });
-    </script>
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    
-    <script>
-      document.querySelectorAll('.clickable-card').forEach(card => {
-        card.addEventListener('click', (e) => {
-          // Если клик был по кнопке "Book Now", ничего не делаем
-          if (e.target.closest('.book-now-btn')) return;
-
-          // Иначе переходим по ссылке карточки
-          window.location.href = card.getAttribute('data-href');
-        });
-      });
-    </script>
-    <script>
-      document.querySelectorAll('.auto-carousel').forEach(function (carousel) {
-        const images = carousel.querySelectorAll('.carousel-img');
-        let current = 0;
-        setInterval(() => {
-          images[current].style.opacity = 0;
-          current = (current + 1) % images.length;
-          images[current].style.opacity = 1;
-        }, 2500); // 2.5 секунды на картинку
-      });
-    </script>
-    
-  </main>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO" crossorigin="anonymous"
+    defer></script>
+  <script src="static/site.js" defer></script>
 </body>
 
 </html>
